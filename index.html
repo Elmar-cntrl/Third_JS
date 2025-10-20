@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Калькулятор</title>
+    <script src="index.js"></script>
+    <style>
+        body {
+            background: #1e1e1e;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .calculator {
+            background: #2c2c2c;
+            padding: 20px;
+            border-radius: 20px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.5);
+        }
+
+        #display {
+            width: 100%;
+            height: 60px;
+            font-size: 26px;
+            text-align: right;
+            border: none;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            padding: 10px;
+            background: #444;
+            color: white;
+        }
+
+        .buttons {
+            display: grid;
+            grid-template-columns: repeat(4, 70px);
+            gap: 10px;
+            justify-content: center;
+        }
+
+        button {
+            height: 60px;
+            font-size: 22px;
+            border: none;
+            border-radius: 10px;
+            background: #555;
+            color: white;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        button:hover {
+            background: #666;
+        }
+
+        button:active {
+            background: #777;
+        }
+
+        button:nth-child(4n) {
+            background: #ff9500;
+        }
+
+        button:nth-child(4n):hover {
+            background: #ffa733;
+        }
+
+        button:nth-child(3) {
+            background: #d9534f;
+        }
+
+        button:nth-child(3):hover {
+            background: #e57373;
+        }
+    </style>
+</head>
+<body>
+<div class="calculator">
+    <input type="text" id="display" readonly>
+
+    <div class="buttons">
+        <button>(</button>
+        <button>)</button>
+        <button>C</button>
+        <button>/</button>
+
+        <button>7</button>
+        <button>8</button>
+        <button>9</button>
+        <button>*</button>
+
+        <button>4</button>
+        <button>5</button>
+        <button>6</button>
+        <button>-</button>
+
+        <button>1</button>
+        <button>2</button>
+        <button>3</button>
+        <button>+</button>
+
+        <button>0</button>
+        <button>.</button>
+        <button>=</button>
+    </div>
+</div>
+</body>
+</html>
